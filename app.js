@@ -216,7 +216,7 @@
 
   async function loadVocabulary() {
     if (!vocabularyPromise) {
-      vocabularyPromise = fetch('vocabulary.json?v=3.1').then(response => {
+      vocabularyPromise = fetch('vocabulary.json?v=3.5').then(response => {
         if (!response.ok) throw new Error('词汇数据加载失败');
         return response.json();
       });
@@ -330,7 +330,7 @@
     return `https://dict.youdao.com/dictvoice?type=2&audio=${encodeURIComponent(text)}`;
   }
 
-  function speak(text, button, rate = 0.82) {
+  function speak(text, button, rate = 0.82, localAsset = '') {
     const cleanText = String(text || '').trim();
     if (!cleanText) return;
 
@@ -340,26 +340,37 @@
     setSpeakingButton(button);
 
     const audio = getPronunciationAudio();
-    let fallbackStarted = false;
-    const fallback = () => {
-      if (fallbackStarted || requestId !== speechRequestId) return;
-      fallbackStarted = true;
-      audio.onerror = null;
-      audio.onended = null;
-      audio.pause();
-      speakWithSystem(cleanText, button, rate, requestId);
+    const sources = [localAsset, pronunciationUrl(cleanText)].filter(Boolean);
+    let sourceIndex = 0;
+    let systemFallbackStarted = false;
+
+    const tryNextSource = () => {
+      if (requestId !== speechRequestId) return;
+      if (sourceIndex >= sources.length) {
+        if (systemFallbackStarted) return;
+        systemFallbackStarted = true;
+        audio.onerror = null;
+        audio.onended = null;
+        audio.pause();
+        speakWithSystem(cleanText, button, rate, requestId);
+        return;
+      }
+
+      const source = sources[sourceIndex];
+      sourceIndex += 1;
+      audio.onerror = tryNextSource;
+      audio.src = source;
+      audio.playbackRate = rate < 0.7 ? 0.72 : 1;
+      audio.defaultPlaybackRate = audio.playbackRate;
+      audio.currentTime = 0;
+      const playPromise = audio.play();
+      if (playPromise?.catch) playPromise.catch(tryNextSource);
     };
 
-    audio.onerror = fallback;
     audio.onended = () => {
       if (requestId === speechRequestId) clearSpeakingButton(button);
     };
-    audio.src = pronunciationUrl(cleanText);
-    audio.playbackRate = rate < 0.7 ? 0.72 : 1;
-    audio.defaultPlaybackRate = audio.playbackRate;
-    audio.currentTime = 0;
-    const playPromise = audio.play();
-    if (playPromise?.catch) playPromise.catch(fallback);
+    tryNextSource();
   }
 
   function showToast(message) {
@@ -420,16 +431,16 @@
     modal.addEventListener('click', event => { if (event.target === modal) close(); });
     document.addEventListener('keydown', event => { if (event.key === 'Escape' && !modal.hidden) close(); });
     document.getElementById('modal-speak')?.addEventListener('click', event => {
-      if (activeModalWord) speak(activeModalWord.word, event.currentTarget);
+      if (activeModalWord) speak(activeModalWord.word, event.currentTarget, 0.82, activeModalWord.audioAsset);
     });
     document.getElementById('modal-slow-speak')?.addEventListener('click', event => {
-      if (activeModalWord) speak(activeModalWord.word, event.currentTarget, 0.58);
+      if (activeModalWord) speak(activeModalWord.word, event.currentTarget, 0.58, activeModalWord.audioAsset);
     });
     document.getElementById('modal-example-speak')?.addEventListener('click', event => {
-      if (activeModalWord) speak(activeModalWord.example, event.currentTarget);
+      if (activeModalWord) speak(activeModalWord.example, event.currentTarget, 0.82, activeModalWord.exampleAudioAsset);
     });
     document.getElementById('modal-example-slow-speak')?.addEventListener('click', event => {
-      if (activeModalWord) speak(activeModalWord.example, event.currentTarget, 0.58);
+      if (activeModalWord) speak(activeModalWord.example, event.currentTarget, 0.58, activeModalWord.exampleAudioAsset);
     });
     document.getElementById('modal-favorite')?.addEventListener('click', event => {
       if (!activeModalWord) return;
@@ -509,7 +520,7 @@
         phraseBox.querySelectorAll('[data-phrase]').forEach(button => button.addEventListener('click', () => speak(button.dataset.phrase, button)));
       }).catch(() => { phraseBox.innerHTML = '<small>短语数据暂时无法加载</small>'; });
     }
-    if (options.autoSpeak) speak(word.word, document.getElementById('modal-speak'));
+    if (options.autoSpeak) speak(word.word, document.getElementById('modal-speak'), 0.82, word.audioAsset);
   }
 
   function todayViewedCount() {

@@ -85,7 +85,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   function renderListen(area, word) {
     const options = makeOptions(word, 'image');
     area.innerHTML = `<p class="question-kicker">听一听，哪个是正确的物品？</p><button class="listen-button" id="play-question" type="button" aria-label="播放单词发音">♪</button><div class="choice-grid">${options.map(item => `<button class="answer-choice" type="button" data-id="${item.id}" aria-label="选择${app.escapeHtml(item.meaning)}"><span class="choice-icon">${app.wordVisualHtml(item, 'choice-object-image')}</span><span class="choice-caption">${app.escapeHtml(item.meaning)}</span></button>`).join('')}</div>`;
-    const play = () => app.speak(word.word, document.getElementById('play-question'));
+    const play = () => app.speak(word.word, document.getElementById('play-question'), 0.82, word.audioAsset);
     document.getElementById('play-question').addEventListener('click', play);
     area.querySelectorAll('.answer-choice').forEach(button => button.addEventListener('click', () => gradeChoice(button, word)));
     play();
@@ -136,8 +136,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     feedback.className = `answer-feedback ${correct ? 'correct' : 'wrong'}`;
     feedback.innerHTML = `<strong>${correct ? `答对了！${app.escapeHtml(word.word)} 是“${app.escapeHtml(word.meaning)}”` : `正确答案：${app.escapeHtml(word.word)} · ${app.escapeHtml(word.meaning)}`}</strong><span>${app.escapeHtml(word.example)}</span><small>${app.escapeHtml(word.exampleTranslation)}</small><div class="feedback-audio-actions"><button class="example-audio-button" id="feedback-example-speak" type="button" aria-label="朗读英文例句">▶ 朗读例句</button><button class="example-audio-button" id="feedback-example-slow-speak" type="button" aria-label="慢速朗读英文例句">慢速</button></div>`;
     feedback.hidden = false;
-    document.getElementById('feedback-example-speak').addEventListener('click', event => app.speak(word.example, event.currentTarget));
-    document.getElementById('feedback-example-slow-speak').addEventListener('click', event => app.speak(word.example, event.currentTarget, 0.58));
+    document.getElementById('feedback-example-speak').addEventListener('click', event => app.speak(word.example, event.currentTarget, 0.82, word.exampleAudioAsset));
+    document.getElementById('feedback-example-slow-speak').addEventListener('click', event => app.speak(word.example, event.currentTarget, 0.58, word.exampleAudioAsset));
     const next = document.getElementById('next-question');
     next.textContent = index === questions.length - 1 ? '查看结果 →' : '下一题 →';
     next.hidden = false;
