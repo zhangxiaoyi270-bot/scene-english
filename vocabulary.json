@@ -927,7 +927,9 @@
     "example": "Put the food in the shopping cart.",
     "exampleTranslation": "把食物放进购物车。",
     "image": "🛒",
-    "hotspot": "cart"
+    "hotspot": "cart",
+    "audioAsset": "audio-word-supermarket-cart.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-cart.mp3"
   },
   {
     "id": "supermarket-basket",
@@ -938,7 +940,9 @@
     "example": "I need a shopping basket.",
     "exampleTranslation": "我需要一个购物篮。",
     "image": "🧺",
-    "hotspot": "basket"
+    "hotspot": "basket",
+    "audioAsset": "audio-word-supermarket-basket.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-basket.mp3"
   },
   {
     "id": "supermarket-shelf",
@@ -949,7 +953,9 @@
     "example": "The cereal is on the shelf.",
     "exampleTranslation": "麦片在货架上。",
     "image": "🗄️",
-    "hotspot": "shelf"
+    "hotspot": "shelf",
+    "audioAsset": "audio-word-supermarket-shelf.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-shelf.mp3"
   },
   {
     "id": "supermarket-aisle",
@@ -960,7 +966,9 @@
     "example": "The rice is in aisle three.",
     "exampleTranslation": "大米在三号过道。",
     "image": "↔️",
-    "hotspot": "aisle"
+    "hotspot": "aisle",
+    "audioAsset": "audio-word-supermarket-aisle.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-aisle.mp3"
   },
   {
     "id": "supermarket-price-tag",
@@ -971,7 +979,9 @@
     "example": "Look at the price tag.",
     "exampleTranslation": "看一下价签。",
     "image": "🏷️",
-    "hotspot": "price-tag"
+    "hotspot": "price-tag",
+    "audioAsset": "audio-word-supermarket-price-tag.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-price-tag.mp3"
   },
   {
     "id": "supermarket-checkout",
@@ -982,7 +992,9 @@
     "example": "Please go to the checkout counter.",
     "exampleTranslation": "请到收银台。",
     "image": "🧾",
-    "hotspot": "checkout"
+    "hotspot": "checkout",
+    "audioAsset": "audio-word-supermarket-checkout.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-checkout.mp3"
   },
   {
     "id": "supermarket-register",
@@ -993,7 +1005,9 @@
     "example": "The cash register is by the counter.",
     "exampleTranslation": "收银机在柜台旁。",
     "image": "💳",
-    "hotspot": "register"
+    "hotspot": "register",
+    "audioAsset": "audio-word-supermarket-register.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-register.mp3"
   },
   {
     "id": "supermarket-conveyor",
@@ -1004,7 +1018,9 @@
     "example": "Put the items on the conveyor belt.",
     "exampleTranslation": "把商品放在传送带上。",
     "image": "➖",
-    "hotspot": "conveyor"
+    "hotspot": "conveyor",
+    "audioAsset": "audio-word-supermarket-conveyor.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-conveyor.mp3"
   },
   {
     "id": "supermarket-bag",
@@ -1015,7 +1031,9 @@
     "example": "I bring a reusable bag.",
     "exampleTranslation": "我自带环保购物袋。",
     "image": "🛍️",
-    "hotspot": "bag"
+    "hotspot": "bag",
+    "audioAsset": "audio-word-supermarket-bag.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-bag.mp3"
   },
   {
     "id": "supermarket-milk",
@@ -1026,7 +1044,9 @@
     "example": "I buy a bottle of milk.",
     "exampleTranslation": "我买一瓶牛奶。",
     "image": "🥛",
-    "hotspot": "milk"
+    "hotspot": "milk",
+    "audioAsset": "audio-word-supermarket-milk.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-milk.mp3"
   },
   {
     "id": "supermarket-cheese",
@@ -1037,7 +1057,9 @@
     "example": "This cheese is fresh.",
     "exampleTranslation": "这块奶酪很新鲜。",
     "image": "🧀",
-    "hotspot": "cheese"
+    "hotspot": "cheese",
+    "audioAsset": "audio-word-supermarket-cheese.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-cheese.mp3"
   },
   {
     "id": "supermarket-yogurt",
@@ -1048,7 +1070,9 @@
     "example": "She eats yogurt for breakfast.",
     "exampleTranslation": "她早餐吃酸奶。",
     "image": "🥣",
-    "hotspot": "yogurt"
+    "hotspot": "yogurt",
+    "audioAsset": "audio-word-supermarket-yogurt.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-yogurt.mp3"
   },
   {
     "id": "supermarket-eggs",
@@ -1059,7 +1083,9 @@
     "example": "I need six eggs.",
     "exampleTranslation": "我需要六个鸡蛋。",
     "image": "🥚",
-    "hotspot": "eggs"
+    "hotspot": "eggs",
+    "audioAsset": "audio-word-supermarket-eggs.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-eggs.mp3"
   },
   {
     "id": "supermarket-bread",
@@ -1071,7 +1097,9 @@
     "exampleTranslation": "面包闻起来很香。",
     "image": "🍞",
     "imageAsset": "bread.png",
-    "hotspot": "bread"
+    "hotspot": "bread",
+    "audioAsset": "audio-word-supermarket-bread.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-bread.mp3"
   },
   {
     "id": "supermarket-rice",
@@ -1082,7 +1110,9 @@
     "example": "We need a bag of rice.",
     "exampleTranslation": "我们需要一袋大米。",
     "image": "🍚",
-    "hotspot": "rice"
+    "hotspot": "rice",
+    "audioAsset": "audio-word-supermarket-rice.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-rice.mp3"
   },
   {
     "id": "supermarket-noodles",
@@ -1093,7 +1123,9 @@
     "example": "These noodles are easy to cook.",
     "exampleTranslation": "这些面条很容易煮。",
     "image": "🍜",
-    "hotspot": "noodles"
+    "hotspot": "noodles",
+    "audioAsset": "audio-word-supermarket-noodles.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-noodles.mp3"
   },
   {
     "id": "supermarket-cereal",
@@ -1104,7 +1136,9 @@
     "example": "I have cereal with milk.",
     "exampleTranslation": "我用牛奶泡麦片吃。",
     "image": "🥣",
-    "hotspot": "cereal"
+    "hotspot": "cereal",
+    "audioAsset": "audio-word-supermarket-cereal.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-cereal.mp3"
   },
   {
     "id": "supermarket-oil",
@@ -1115,7 +1149,9 @@
     "example": "We need some cooking oil.",
     "exampleTranslation": "我们需要一些食用油。",
     "image": "🫗",
-    "hotspot": "oil"
+    "hotspot": "oil",
+    "audioAsset": "audio-word-supermarket-oil.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-oil.mp3"
   },
   {
     "id": "supermarket-water",
@@ -1126,7 +1162,9 @@
     "example": "Please buy some water.",
     "exampleTranslation": "请买一些水。",
     "image": "💧",
-    "hotspot": "water"
+    "hotspot": "water",
+    "audioAsset": "audio-word-supermarket-water.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-water.mp3"
   },
   {
     "id": "supermarket-juice",
@@ -1137,7 +1175,9 @@
     "example": "Orange juice is on sale.",
     "exampleTranslation": "橙汁正在促销。",
     "image": "🧃",
-    "hotspot": "juice"
+    "hotspot": "juice",
+    "audioAsset": "audio-word-supermarket-juice.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-juice.mp3"
   },
   {
     "id": "supermarket-coffee",
@@ -1148,7 +1188,9 @@
     "example": "I drink coffee every morning.",
     "exampleTranslation": "我每天早上喝咖啡。",
     "image": "☕",
-    "hotspot": "coffee"
+    "hotspot": "coffee",
+    "audioAsset": "audio-word-supermarket-coffee.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-coffee.mp3"
   },
   {
     "id": "supermarket-tea",
@@ -1159,7 +1201,9 @@
     "example": "This tea is from China.",
     "exampleTranslation": "这种茶来自中国。",
     "image": "🍵",
-    "hotspot": "tea"
+    "hotspot": "tea",
+    "audioAsset": "audio-word-supermarket-tea.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-tea.mp3"
   },
   {
     "id": "supermarket-apple",
@@ -1171,7 +1215,9 @@
     "exampleTranslation": "这个苹果是红色的。",
     "image": "🍎",
     "imageAsset": "apple.png",
-    "hotspot": "apple"
+    "hotspot": "apple",
+    "audioAsset": "audio-word-supermarket-apple.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-apple.mp3"
   },
   {
     "id": "supermarket-banana",
@@ -1182,7 +1228,9 @@
     "example": "The bananas are ripe.",
     "exampleTranslation": "这些香蕉熟了。",
     "image": "🍌",
-    "hotspot": "banana"
+    "hotspot": "banana",
+    "audioAsset": "audio-word-supermarket-banana.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-banana.mp3"
   },
   {
     "id": "supermarket-orange",
@@ -1193,7 +1241,9 @@
     "example": "I would like two oranges.",
     "exampleTranslation": "我想要两个橙子。",
     "image": "🍊",
-    "hotspot": "orange"
+    "hotspot": "orange",
+    "audioAsset": "audio-word-supermarket-orange.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-orange.mp3"
   },
   {
     "id": "supermarket-grapes",
@@ -1204,7 +1254,9 @@
     "example": "These grapes are sweet.",
     "exampleTranslation": "这些葡萄很甜。",
     "image": "🍇",
-    "hotspot": "grapes"
+    "hotspot": "grapes",
+    "audioAsset": "audio-word-supermarket-grapes.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-grapes.mp3"
   },
   {
     "id": "supermarket-tomato",
@@ -1215,7 +1267,9 @@
     "example": "We need three tomatoes.",
     "exampleTranslation": "我们需要三个西红柿。",
     "image": "🍅",
-    "hotspot": "tomato"
+    "hotspot": "tomato",
+    "audioAsset": "audio-word-supermarket-tomato.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-tomato.mp3"
   },
   {
     "id": "supermarket-potato",
@@ -1226,7 +1280,9 @@
     "example": "The potatoes are in this box.",
     "exampleTranslation": "土豆在这个箱子里。",
     "image": "🥔",
-    "hotspot": "potato"
+    "hotspot": "potato",
+    "audioAsset": "audio-word-supermarket-potato.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-potato.mp3"
   },
   {
     "id": "supermarket-carrot",
@@ -1237,7 +1293,9 @@
     "example": "Carrots are good for you.",
     "exampleTranslation": "胡萝卜对身体有益。",
     "image": "🥕",
-    "hotspot": "carrot"
+    "hotspot": "carrot",
+    "audioAsset": "audio-word-supermarket-carrot.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-carrot.mp3"
   },
   {
     "id": "supermarket-onion",
@@ -1248,7 +1306,9 @@
     "example": "Please buy one onion.",
     "exampleTranslation": "请买一个洋葱。",
     "image": "🧅",
-    "hotspot": "onion"
+    "hotspot": "onion",
+    "audioAsset": "audio-word-supermarket-onion.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-onion.mp3"
   },
   {
     "id": "supermarket-cucumber",
@@ -1259,7 +1319,9 @@
     "example": "The cucumber is fresh.",
     "exampleTranslation": "这根黄瓜很新鲜。",
     "image": "🥒",
-    "hotspot": "cucumber"
+    "hotspot": "cucumber",
+    "audioAsset": "audio-word-supermarket-cucumber.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-cucumber.mp3"
   },
   {
     "id": "supermarket-lettuce",
@@ -1270,7 +1332,9 @@
     "example": "I need lettuce for the salad.",
     "exampleTranslation": "我做沙拉需要生菜。",
     "image": "🥬",
-    "hotspot": "lettuce"
+    "hotspot": "lettuce",
+    "audioAsset": "audio-word-supermarket-lettuce.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-lettuce.mp3"
   },
   {
     "id": "supermarket-chicken",
@@ -1281,7 +1345,9 @@
     "example": "The chicken is in the meat section.",
     "exampleTranslation": "鸡肉在肉类区。",
     "image": "🍗",
-    "hotspot": "chicken"
+    "hotspot": "chicken",
+    "audioAsset": "audio-word-supermarket-chicken.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-chicken.mp3"
   },
   {
     "id": "supermarket-fish",
@@ -1292,7 +1358,9 @@
     "example": "This fish is fresh.",
     "exampleTranslation": "这条鱼很新鲜。",
     "image": "🐟",
-    "hotspot": "fish"
+    "hotspot": "fish",
+    "audioAsset": "audio-word-supermarket-fish.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-fish.mp3"
   },
   {
     "id": "supermarket-beef",
@@ -1303,7 +1371,9 @@
     "example": "We need some beef for dinner.",
     "exampleTranslation": "晚饭我们需要一些牛肉。",
     "image": "🥩",
-    "hotspot": "beef"
+    "hotspot": "beef",
+    "audioAsset": "audio-word-supermarket-beef.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-beef.mp3"
   },
   {
     "id": "supermarket-soap",
@@ -1314,7 +1384,9 @@
     "example": "This soap smells nice.",
     "exampleTranslation": "这种肥皂闻起来很香。",
     "image": "🧼",
-    "hotspot": "soap"
+    "hotspot": "soap",
+    "audioAsset": "audio-word-supermarket-soap.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-soap.mp3"
   },
   {
     "id": "supermarket-tissue",
@@ -1325,7 +1397,9 @@
     "example": "Please buy a box of tissues.",
     "exampleTranslation": "请买一盒纸巾。",
     "image": "🧻",
-    "hotspot": "tissue"
+    "hotspot": "tissue",
+    "audioAsset": "audio-word-supermarket-tissue.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-tissue.mp3"
   },
   {
     "id": "supermarket-toothpaste",
@@ -1336,7 +1410,9 @@
     "example": "I need a tube of toothpaste.",
     "exampleTranslation": "我需要一管牙膏。",
     "image": "🪥",
-    "hotspot": "toothpaste"
+    "hotspot": "toothpaste",
+    "audioAsset": "audio-word-supermarket-toothpaste.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-toothpaste.mp3"
   },
   {
     "id": "supermarket-shampoo",
@@ -1347,7 +1423,9 @@
     "example": "This shampoo is on sale.",
     "exampleTranslation": "这款洗发水正在促销。",
     "image": "🧴",
-    "hotspot": "shampoo"
+    "hotspot": "shampoo",
+    "audioAsset": "audio-word-supermarket-shampoo.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-shampoo.mp3"
   },
   {
     "id": "supermarket-detergent",
@@ -1358,7 +1436,9 @@
     "example": "The detergent is on the bottom shelf.",
     "exampleTranslation": "洗涤剂在底层货架上。",
     "image": "🧴",
-    "hotspot": "detergent"
+    "hotspot": "detergent",
+    "audioAsset": "audio-word-supermarket-detergent.mp3",
+    "exampleAudioAsset": "audio-example-supermarket-detergent.mp3"
   },
   {
     "id": "livingroom-sofa",

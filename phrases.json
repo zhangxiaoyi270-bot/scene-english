@@ -1,37 +1,425 @@
 [
-  {"id":"bedroom-make-bed","scene":"bedroom","phrase":"make the bed","meaning":"整理床铺","wordIds":["bedroom-bed"]},
-  {"id":"bedroom-turn-on-lamp","scene":"bedroom","phrase":"turn on the lamp","meaning":"打开台灯","wordIds":["bedroom-lamp"]},
-  {"id":"bedroom-open-curtains","scene":"bedroom","phrase":"open the curtains","meaning":"拉开窗帘","wordIds":["bedroom-curtain"]},
-  {"id":"bedroom-close-door","scene":"bedroom","phrase":"close the door","meaning":"关门","wordIds":["bedroom-door"]},
-  {"id":"bedroom-put-on-slippers","scene":"bedroom","phrase":"put on the slippers","meaning":"穿上拖鞋","wordIds":["bedroom-slippers"]},
-  {"id":"bedroom-set-alarm","scene":"bedroom","phrase":"set the alarm clock","meaning":"设置闹钟","wordIds":["bedroom-alarm-clock"]},
-  {"id":"bedroom-hang-up-shirt","scene":"bedroom","phrase":"hang up the shirt","meaning":"把衬衫挂起来","wordIds":["bedroom-hanger","bedroom-wardrobe"]},
-  {"id":"bedroom-sit-at-desk","scene":"bedroom","phrase":"sit at the desk","meaning":"坐在书桌前","wordIds":["bedroom-desk","bedroom-chair"]},
-
-  {"id":"kitchen-wash-dishes","scene":"kitchen","phrase":"wash the dishes","meaning":"洗碗","wordIds":["kitchen-sink","kitchen-plate"]},
-  {"id":"kitchen-open-fridge","scene":"kitchen","phrase":"open the refrigerator","meaning":"打开冰箱","wordIds":["kitchen-refrigerator"]},
-  {"id":"kitchen-boil-water","scene":"kitchen","phrase":"boil some water","meaning":"烧一些水","wordIds":["kitchen-kettle"]},
-  {"id":"kitchen-cut-vegetables","scene":"kitchen","phrase":"cut the vegetables","meaning":"切蔬菜","wordIds":["kitchen-knife","kitchen-cutting-board"]},
-  {"id":"kitchen-pour-cup","scene":"kitchen","phrase":"pour tea into the cup","meaning":"把茶倒进杯子","wordIds":["kitchen-cup"]},
-  {"id":"kitchen-heat-microwave","scene":"kitchen","phrase":"heat it in the microwave","meaning":"用微波炉加热","wordIds":["kitchen-microwave"]},
-  {"id":"kitchen-fry-pan","scene":"kitchen","phrase":"fry it in a pan","meaning":"用平底锅煎","wordIds":["kitchen-frying-pan"]},
-  {"id":"kitchen-set-table","scene":"kitchen","phrase":"set the table","meaning":"摆餐桌","wordIds":["kitchen-table","kitchen-plate"]},
-
-  {"id":"supermarket-shopping-cart","scene":"supermarket","phrase":"push the shopping cart","meaning":"推购物车","wordIds":["supermarket-cart"]},
-  {"id":"supermarket-pick-apples","scene":"supermarket","phrase":"pick some apples","meaning":"挑选一些苹果","wordIds":["supermarket-apple"]},
-  {"id":"supermarket-buy-bread","scene":"supermarket","phrase":"buy a loaf of bread","meaning":"买一条面包","wordIds":["supermarket-bread"]},
-  {"id":"supermarket-check-price","scene":"supermarket","phrase":"check the price","meaning":"查看价格","wordIds":["supermarket-price-tag"]},
-  {"id":"supermarket-pay-card","scene":"supermarket","phrase":"pay by card","meaning":"刷卡付款","wordIds":["supermarket-checkout"]},
-  {"id":"supermarket-wait-line","scene":"supermarket","phrase":"wait in line","meaning":"排队等候","wordIds":["supermarket-checkout"]},
-  {"id":"supermarket-on-sale","scene":"supermarket","phrase":"be on sale","meaning":"正在促销","wordIds":["supermarket-price-tag"]},
-  {"id":"supermarket-bottle-water","scene":"supermarket","phrase":"a bottle of water","meaning":"一瓶水","wordIds":["supermarket-water"]},
-
-  {"id":"livingroom-sit-sofa","scene":"livingroom","phrase":"sit on the sofa","meaning":"坐在沙发上","wordIds":["livingroom-sofa"]},
-  {"id":"livingroom-turn-tv","scene":"livingroom","phrase":"turn on the television","meaning":"打开电视","wordIds":["livingroom-television"]},
-  {"id":"livingroom-use-remote","scene":"livingroom","phrase":"use the remote control","meaning":"使用遥控器","wordIds":["livingroom-remote-control"]},
-  {"id":"livingroom-close-curtains","scene":"livingroom","phrase":"close the curtains","meaning":"拉上窗帘","wordIds":["livingroom-curtain"]},
-  {"id":"livingroom-read-book","scene":"livingroom","phrase":"read a book","meaning":"看书","wordIds":["livingroom-book"]},
-  {"id":"livingroom-water-plant","scene":"livingroom","phrase":"water the plant","meaning":"给植物浇水","wordIds":["livingroom-plant"]},
-  {"id":"livingroom-turn-lamp","scene":"livingroom","phrase":"turn on the floor lamp","meaning":"打开落地灯","wordIds":["livingroom-floor-lamp"]},
-  {"id":"livingroom-put-cushion","scene":"livingroom","phrase":"put the cushion on the sofa","meaning":"把靠垫放在沙发上","wordIds":["livingroom-cushion","livingroom-sofa"]}
+  {
+    "id": "bedroom-make-bed",
+    "scene": "bedroom",
+    "phrase": "make the bed",
+    "meaning": "整理床铺",
+    "sentence": "I make the bed every morning.",
+    "sentenceMeaning": "我每天早上整理床铺。",
+    "wordIds": [
+      "bedroom-bed"
+    ],
+    "audioAsset": "audio-phrase-bedroom-make-bed.mp3",
+    "sentenceAudioAsset": "audio-sentence-bedroom-make-bed.mp3"
+  },
+  {
+    "id": "bedroom-turn-on-lamp",
+    "scene": "bedroom",
+    "phrase": "turn on the lamp",
+    "meaning": "打开台灯",
+    "sentence": "Please turn on the lamp.",
+    "sentenceMeaning": "请打开台灯。",
+    "wordIds": [
+      "bedroom-lamp"
+    ],
+    "audioAsset": "audio-phrase-bedroom-turn-on-lamp.mp3",
+    "sentenceAudioAsset": "audio-sentence-bedroom-turn-on-lamp.mp3"
+  },
+  {
+    "id": "bedroom-open-curtains",
+    "scene": "bedroom",
+    "phrase": "open the curtains",
+    "meaning": "拉开窗帘",
+    "sentence": "I open the curtains in the morning.",
+    "sentenceMeaning": "我早上拉开窗帘。",
+    "wordIds": [
+      "bedroom-curtain"
+    ],
+    "audioAsset": "audio-phrase-bedroom-open-curtains.mp3",
+    "sentenceAudioAsset": "audio-sentence-bedroom-open-curtains.mp3"
+  },
+  {
+    "id": "bedroom-close-door",
+    "scene": "bedroom",
+    "phrase": "close the door",
+    "meaning": "关门",
+    "sentence": "Please close the door.",
+    "sentenceMeaning": "请把门关上。",
+    "wordIds": [
+      "bedroom-door"
+    ],
+    "audioAsset": "audio-phrase-bedroom-close-door.mp3",
+    "sentenceAudioAsset": "audio-sentence-bedroom-close-door.mp3"
+  },
+  {
+    "id": "bedroom-put-on-slippers",
+    "scene": "bedroom",
+    "phrase": "put on the slippers",
+    "meaning": "穿上拖鞋",
+    "sentence": "I put on my slippers.",
+    "sentenceMeaning": "我穿上拖鞋。",
+    "wordIds": [
+      "bedroom-slippers"
+    ],
+    "audioAsset": "audio-phrase-bedroom-put-on-slippers.mp3",
+    "sentenceAudioAsset": "audio-sentence-bedroom-put-on-slippers.mp3"
+  },
+  {
+    "id": "bedroom-set-alarm",
+    "scene": "bedroom",
+    "phrase": "set the alarm clock",
+    "meaning": "设置闹钟",
+    "sentence": "I set the alarm clock for seven.",
+    "sentenceMeaning": "我把闹钟设在七点。",
+    "wordIds": [
+      "bedroom-alarm-clock"
+    ],
+    "audioAsset": "audio-phrase-bedroom-set-alarm.mp3",
+    "sentenceAudioAsset": "audio-sentence-bedroom-set-alarm.mp3"
+  },
+  {
+    "id": "bedroom-hang-up-shirt",
+    "scene": "bedroom",
+    "phrase": "hang up the shirt",
+    "meaning": "把衬衫挂起来",
+    "sentence": "I hang up the shirt in the wardrobe.",
+    "sentenceMeaning": "我把衬衫挂进衣柜。",
+    "wordIds": [
+      "bedroom-hanger",
+      "bedroom-wardrobe"
+    ],
+    "audioAsset": "audio-phrase-bedroom-hang-up-shirt.mp3",
+    "sentenceAudioAsset": "audio-sentence-bedroom-hang-up-shirt.mp3"
+  },
+  {
+    "id": "bedroom-sit-at-desk",
+    "scene": "bedroom",
+    "phrase": "sit at the desk",
+    "meaning": "坐在书桌前",
+    "sentence": "I sit at the desk and read.",
+    "sentenceMeaning": "我坐在书桌前看书。",
+    "wordIds": [
+      "bedroom-desk",
+      "bedroom-chair"
+    ],
+    "audioAsset": "audio-phrase-bedroom-sit-at-desk.mp3",
+    "sentenceAudioAsset": "audio-sentence-bedroom-sit-at-desk.mp3"
+  },
+  {
+    "id": "kitchen-wash-dishes",
+    "scene": "kitchen",
+    "phrase": "wash the dishes",
+    "meaning": "洗碗",
+    "sentence": "I wash the dishes after dinner.",
+    "sentenceMeaning": "我晚饭后洗碗。",
+    "wordIds": [
+      "kitchen-sink",
+      "kitchen-plate"
+    ],
+    "audioAsset": "audio-phrase-kitchen-wash-dishes.mp3",
+    "sentenceAudioAsset": "audio-sentence-kitchen-wash-dishes.mp3"
+  },
+  {
+    "id": "kitchen-open-fridge",
+    "scene": "kitchen",
+    "phrase": "open the refrigerator",
+    "meaning": "打开冰箱",
+    "sentence": "Please open the refrigerator.",
+    "sentenceMeaning": "请打开冰箱。",
+    "wordIds": [
+      "kitchen-refrigerator"
+    ],
+    "audioAsset": "audio-phrase-kitchen-open-fridge.mp3",
+    "sentenceAudioAsset": "audio-sentence-kitchen-open-fridge.mp3"
+  },
+  {
+    "id": "kitchen-boil-water",
+    "scene": "kitchen",
+    "phrase": "boil some water",
+    "meaning": "烧一些水",
+    "sentence": "I boil some water in the kettle.",
+    "sentenceMeaning": "我用水壶烧一些水。",
+    "wordIds": [
+      "kitchen-kettle"
+    ],
+    "audioAsset": "audio-phrase-kitchen-boil-water.mp3",
+    "sentenceAudioAsset": "audio-sentence-kitchen-boil-water.mp3"
+  },
+  {
+    "id": "kitchen-cut-vegetables",
+    "scene": "kitchen",
+    "phrase": "cut the vegetables",
+    "meaning": "切蔬菜",
+    "sentence": "I cut the vegetables on the cutting board.",
+    "sentenceMeaning": "我在砧板上切蔬菜。",
+    "wordIds": [
+      "kitchen-knife",
+      "kitchen-cutting-board"
+    ],
+    "audioAsset": "audio-phrase-kitchen-cut-vegetables.mp3",
+    "sentenceAudioAsset": "audio-sentence-kitchen-cut-vegetables.mp3"
+  },
+  {
+    "id": "kitchen-pour-cup",
+    "scene": "kitchen",
+    "phrase": "pour tea into the cup",
+    "meaning": "把茶倒进杯子",
+    "sentence": "Please pour tea into the cup.",
+    "sentenceMeaning": "请把茶倒进杯子。",
+    "wordIds": [
+      "kitchen-cup"
+    ],
+    "audioAsset": "audio-phrase-kitchen-pour-cup.mp3",
+    "sentenceAudioAsset": "audio-sentence-kitchen-pour-cup.mp3"
+  },
+  {
+    "id": "kitchen-heat-microwave",
+    "scene": "kitchen",
+    "phrase": "heat it in the microwave",
+    "meaning": "用微波炉加热",
+    "sentence": "I heat the food in the microwave.",
+    "sentenceMeaning": "我用微波炉加热食物。",
+    "wordIds": [
+      "kitchen-microwave"
+    ],
+    "audioAsset": "audio-phrase-kitchen-heat-microwave.mp3",
+    "sentenceAudioAsset": "audio-sentence-kitchen-heat-microwave.mp3"
+  },
+  {
+    "id": "kitchen-fry-pan",
+    "scene": "kitchen",
+    "phrase": "fry it in a pan",
+    "meaning": "用平底锅煎",
+    "sentence": "I fry an egg in the pan.",
+    "sentenceMeaning": "我在平底锅里煎一个鸡蛋。",
+    "wordIds": [
+      "kitchen-frying-pan"
+    ],
+    "audioAsset": "audio-phrase-kitchen-fry-pan.mp3",
+    "sentenceAudioAsset": "audio-sentence-kitchen-fry-pan.mp3"
+  },
+  {
+    "id": "kitchen-set-table",
+    "scene": "kitchen",
+    "phrase": "set the table",
+    "meaning": "摆餐桌",
+    "sentence": "We set the table before dinner.",
+    "sentenceMeaning": "我们晚饭前摆好餐桌。",
+    "wordIds": [
+      "kitchen-table",
+      "kitchen-plate"
+    ],
+    "audioAsset": "audio-phrase-kitchen-set-table.mp3",
+    "sentenceAudioAsset": "audio-sentence-kitchen-set-table.mp3"
+  },
+  {
+    "id": "supermarket-shopping-cart",
+    "scene": "supermarket",
+    "phrase": "push the shopping cart",
+    "meaning": "推购物车",
+    "sentence": "I push the shopping cart.",
+    "sentenceMeaning": "我推着购物车。",
+    "wordIds": [
+      "supermarket-cart"
+    ],
+    "audioAsset": "audio-phrase-supermarket-shopping-cart.mp3",
+    "sentenceAudioAsset": "audio-sentence-supermarket-shopping-cart.mp3"
+  },
+  {
+    "id": "supermarket-pick-apples",
+    "scene": "supermarket",
+    "phrase": "pick some apples",
+    "meaning": "挑选一些苹果",
+    "sentence": "I pick some red apples.",
+    "sentenceMeaning": "我挑选了一些红苹果。",
+    "wordIds": [
+      "supermarket-apple"
+    ],
+    "audioAsset": "audio-phrase-supermarket-pick-apples.mp3",
+    "sentenceAudioAsset": "audio-sentence-supermarket-pick-apples.mp3"
+  },
+  {
+    "id": "supermarket-buy-bread",
+    "scene": "supermarket",
+    "phrase": "buy a loaf of bread",
+    "meaning": "买一条面包",
+    "sentence": "I buy a loaf of bread.",
+    "sentenceMeaning": "我买了一条面包。",
+    "wordIds": [
+      "supermarket-bread"
+    ],
+    "audioAsset": "audio-phrase-supermarket-buy-bread.mp3",
+    "sentenceAudioAsset": "audio-sentence-supermarket-buy-bread.mp3"
+  },
+  {
+    "id": "supermarket-check-price",
+    "scene": "supermarket",
+    "phrase": "check the price",
+    "meaning": "查看价格",
+    "sentence": "I check the price before I buy it.",
+    "sentenceMeaning": "购买前我先查看价格。",
+    "wordIds": [
+      "supermarket-price-tag"
+    ],
+    "audioAsset": "audio-phrase-supermarket-check-price.mp3",
+    "sentenceAudioAsset": "audio-sentence-supermarket-check-price.mp3"
+  },
+  {
+    "id": "supermarket-pay-card",
+    "scene": "supermarket",
+    "phrase": "pay by card",
+    "meaning": "刷卡付款",
+    "sentence": "Can I pay by card?",
+    "sentenceMeaning": "我可以刷卡付款吗？",
+    "wordIds": [
+      "supermarket-checkout"
+    ],
+    "audioAsset": "audio-phrase-supermarket-pay-card.mp3",
+    "sentenceAudioAsset": "audio-sentence-supermarket-pay-card.mp3"
+  },
+  {
+    "id": "supermarket-wait-line",
+    "scene": "supermarket",
+    "phrase": "wait in line",
+    "meaning": "排队等候",
+    "sentence": "We wait in line at the checkout.",
+    "sentenceMeaning": "我们在收银台排队等候。",
+    "wordIds": [
+      "supermarket-checkout"
+    ],
+    "audioAsset": "audio-phrase-supermarket-wait-line.mp3",
+    "sentenceAudioAsset": "audio-sentence-supermarket-wait-line.mp3"
+  },
+  {
+    "id": "supermarket-on-sale",
+    "scene": "supermarket",
+    "phrase": "be on sale",
+    "meaning": "正在促销",
+    "sentence": "The juice is on sale.",
+    "sentenceMeaning": "果汁正在促销。",
+    "wordIds": [
+      "supermarket-price-tag",
+      "supermarket-juice"
+    ],
+    "audioAsset": "audio-phrase-supermarket-on-sale.mp3",
+    "sentenceAudioAsset": "audio-sentence-supermarket-on-sale.mp3"
+  },
+  {
+    "id": "supermarket-bottle-water",
+    "scene": "supermarket",
+    "phrase": "a bottle of water",
+    "meaning": "一瓶水",
+    "sentence": "I need a bottle of water.",
+    "sentenceMeaning": "我需要一瓶水。",
+    "wordIds": [
+      "supermarket-water"
+    ],
+    "audioAsset": "audio-phrase-supermarket-bottle-water.mp3",
+    "sentenceAudioAsset": "audio-sentence-supermarket-bottle-water.mp3"
+  },
+  {
+    "id": "livingroom-sit-sofa",
+    "scene": "livingroom",
+    "phrase": "sit on the sofa",
+    "meaning": "坐在沙发上",
+    "sentence": "I sit on the sofa.",
+    "sentenceMeaning": "我坐在沙发上。",
+    "wordIds": [
+      "livingroom-sofa"
+    ],
+    "audioAsset": "audio-phrase-livingroom-sit-sofa.mp3",
+    "sentenceAudioAsset": "audio-sentence-livingroom-sit-sofa.mp3"
+  },
+  {
+    "id": "livingroom-turn-tv",
+    "scene": "livingroom",
+    "phrase": "turn on the television",
+    "meaning": "打开电视",
+    "sentence": "Please turn on the television.",
+    "sentenceMeaning": "请打开电视。",
+    "wordIds": [
+      "livingroom-television"
+    ],
+    "audioAsset": "audio-phrase-livingroom-turn-tv.mp3",
+    "sentenceAudioAsset": "audio-sentence-livingroom-turn-tv.mp3"
+  },
+  {
+    "id": "livingroom-use-remote",
+    "scene": "livingroom",
+    "phrase": "use the remote control",
+    "meaning": "使用遥控器",
+    "sentence": "I use the remote control.",
+    "sentenceMeaning": "我使用遥控器。",
+    "wordIds": [
+      "livingroom-remote-control"
+    ],
+    "audioAsset": "audio-phrase-livingroom-use-remote.mp3",
+    "sentenceAudioAsset": "audio-sentence-livingroom-use-remote.mp3"
+  },
+  {
+    "id": "livingroom-close-curtains",
+    "scene": "livingroom",
+    "phrase": "close the curtains",
+    "meaning": "拉上窗帘",
+    "sentence": "Please close the curtains.",
+    "sentenceMeaning": "请拉上窗帘。",
+    "wordIds": [
+      "livingroom-curtain"
+    ],
+    "audioAsset": "audio-phrase-livingroom-close-curtains.mp3",
+    "sentenceAudioAsset": "audio-sentence-livingroom-close-curtains.mp3"
+  },
+  {
+    "id": "livingroom-read-book",
+    "scene": "livingroom",
+    "phrase": "read a book",
+    "meaning": "看书",
+    "sentence": "I read a book in the living room.",
+    "sentenceMeaning": "我在客厅里看书。",
+    "wordIds": [
+      "livingroom-book"
+    ],
+    "audioAsset": "audio-phrase-livingroom-read-book.mp3",
+    "sentenceAudioAsset": "audio-sentence-livingroom-read-book.mp3"
+  },
+  {
+    "id": "livingroom-water-plant",
+    "scene": "livingroom",
+    "phrase": "water the plant",
+    "meaning": "给植物浇水",
+    "sentence": "I water the plant every morning.",
+    "sentenceMeaning": "我每天早上给植物浇水。",
+    "wordIds": [
+      "livingroom-plant"
+    ],
+    "audioAsset": "audio-phrase-livingroom-water-plant.mp3",
+    "sentenceAudioAsset": "audio-sentence-livingroom-water-plant.mp3"
+  },
+  {
+    "id": "livingroom-turn-lamp",
+    "scene": "livingroom",
+    "phrase": "turn on the floor lamp",
+    "meaning": "打开落地灯",
+    "sentence": "I turn on the floor lamp.",
+    "sentenceMeaning": "我打开落地灯。",
+    "wordIds": [
+      "livingroom-floor-lamp"
+    ],
+    "audioAsset": "audio-phrase-livingroom-turn-lamp.mp3",
+    "sentenceAudioAsset": "audio-sentence-livingroom-turn-lamp.mp3"
+  },
+  {
+    "id": "livingroom-put-cushion",
+    "scene": "livingroom",
+    "phrase": "put the cushion on the sofa",
+    "meaning": "把靠垫放在沙发上",
+    "sentence": "I put the cushion on the sofa.",
+    "sentenceMeaning": "我把靠垫放在沙发上。",
+    "wordIds": [
+      "livingroom-cushion",
+      "livingroom-sofa"
+    ],
+    "audioAsset": "audio-phrase-livingroom-put-cushion.mp3",
+    "sentenceAudioAsset": "audio-sentence-livingroom-put-cushion.mp3"
+  }
 ]

@@ -75,13 +75,27 @@
   }
 
   function exportProgress() {
-    return JSON.stringify({ app: 'Scene English', exportedAt: new Date().toISOString(), progress: getProgress() }, null, 2);
+    return JSON.stringify({
+      app: 'Scene English',
+      formatVersion: 1,
+      vocabularySize: TOTAL_WORDS,
+      exportedAt: new Date().toISOString(),
+      progress: getProgress()
+    }, null, 2);
   }
 
   function importProgress(payload) {
+    if (payload?.app && payload.app !== 'Scene English') throw new Error('这不是“看图学英语”的进度文件');
+    if (payload?.formatVersion && payload.formatVersion > 1) throw new Error('进度文件版本过新，请先更新网站');
     const data = payload?.progress || payload;
     if (!data || typeof data !== 'object' || Array.isArray(data)) throw new Error('进度文件格式不正确');
     if (data.viewed && typeof data.viewed !== 'object') throw new Error('进度文件缺少有效学习记录');
+    for (const key of ['favorites', 'mastered', 'review', 'practiceResults']) {
+      if (data[key] != null && !Array.isArray(data[key])) throw new Error('进度文件中的学习记录不完整');
+    }
+    if (data.wordStats != null && (typeof data.wordStats !== 'object' || Array.isArray(data.wordStats))) {
+      throw new Error('进度文件中的复习记录不完整');
+    }
     saveProgress(data);
     return getProgress();
   }
@@ -216,7 +230,7 @@
 
   async function loadVocabulary() {
     if (!vocabularyPromise) {
-      vocabularyPromise = fetch('vocabulary.json?v=3.6').then(response => {
+      vocabularyPromise = fetch('vocabulary.json?v=3.7').then(response => {
         if (!response.ok) throw new Error('词汇数据加载失败');
         return response.json();
       });
@@ -226,7 +240,7 @@
 
   async function loadHotspots() {
     if (!hotspotsPromise) {
-      hotspotsPromise = fetch('hotspots.json?v=3.1').then(response => {
+      hotspotsPromise = fetch('hotspots.json?v=3.7').then(response => {
         if (!response.ok) throw new Error('热点数据加载失败');
         return response.json();
       });
@@ -236,7 +250,7 @@
 
   async function loadPhrases() {
     if (!phrasesPromise) {
-      phrasesPromise = fetch('phrases.json?v=3.1').then(response => {
+      phrasesPromise = fetch('phrases.json?v=3.7').then(response => {
         if (!response.ok) throw new Error('短语数据加载失败');
         return response.json();
       });
@@ -515,9 +529,12 @@
         if (activeModalWord?.id !== word.id) return;
         const related = phrases.filter(item => item.wordIds?.includes(word.id)).slice(0, 3);
         phraseBox.innerHTML = related.length
-          ? `<span>常用搭配</span>${related.map(item => `<button type="button" data-phrase="${escapeHtml(item.phrase)}"><b>${escapeHtml(item.phrase)}</b><small>${escapeHtml(item.meaning)}</small></button>`).join('')}`
+          ? `<span>常用搭配</span>${related.map((item, index) => `<button type="button" data-phrase-index="${index}"><b>▶ ${escapeHtml(item.phrase)}</b><small>${escapeHtml(item.meaning)}</small></button>`).join('')}`
           : '<span>常用搭配</span><small>这个词的短语正在补充中</small>';
-        phraseBox.querySelectorAll('[data-phrase]').forEach(button => button.addEventListener('click', () => speak(button.dataset.phrase, button)));
+        phraseBox.querySelectorAll('[data-phrase-index]').forEach(button => button.addEventListener('click', () => {
+          const item = related[Number(button.dataset.phraseIndex)];
+          if (item) speak(item.phrase, button, 0.82, item.audioAsset);
+        }));
       }).catch(() => { phraseBox.innerHTML = '<small>短语数据暂时无法加载</small>'; });
     }
     if (options.autoSpeak) speak(word.word, document.getElementById('modal-speak'), 0.82, word.audioAsset);
