@@ -216,7 +216,7 @@
 
   async function loadVocabulary() {
     if (!vocabularyPromise) {
-      vocabularyPromise = fetch('vocabulary.json?v=3.5').then(response => {
+      vocabularyPromise = fetch('vocabulary.json?v=3.6').then(response => {
         if (!response.ok) throw new Error('词汇数据加载失败');
         return response.json();
       });

@@ -471,7 +471,9 @@
     "exampleTranslation": "牛奶在冰箱里。",
     "image": "🧊",
     "imageAsset": "refrigerator.png",
-    "hotspot": "refrigerator"
+    "hotspot": "refrigerator",
+    "audioAsset": "audio-word-kitchen-refrigerator.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-refrigerator.mp3"
   },
   {
     "id": "kitchen-freezer",
@@ -482,7 +484,9 @@
     "example": "The ice cream is in the freezer.",
     "exampleTranslation": "冰淇淋在冷冻室里。",
     "image": "❄️",
-    "hotspot": "freezer"
+    "hotspot": "freezer",
+    "audioAsset": "audio-word-kitchen-freezer.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-freezer.mp3"
   },
   {
     "id": "kitchen-oven",
@@ -493,7 +497,9 @@
     "example": "The bread is in the oven.",
     "exampleTranslation": "面包在烤箱里。",
     "image": "♨️",
-    "hotspot": "oven"
+    "hotspot": "oven",
+    "audioAsset": "audio-word-kitchen-oven.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-oven.mp3"
   },
   {
     "id": "kitchen-stove",
@@ -504,7 +510,9 @@
     "example": "The pot is on the stove.",
     "exampleTranslation": "锅在炉灶上。",
     "image": "🔥",
-    "hotspot": "stove"
+    "hotspot": "stove",
+    "audioAsset": "audio-word-kitchen-stove.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-stove.mp3"
   },
   {
     "id": "kitchen-microwave",
@@ -515,7 +523,9 @@
     "example": "Heat the food in the microwave.",
     "exampleTranslation": "用微波炉加热食物。",
     "image": "📻",
-    "hotspot": "microwave"
+    "hotspot": "microwave",
+    "audioAsset": "audio-word-kitchen-microwave.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-microwave.mp3"
   },
   {
     "id": "kitchen-sink",
@@ -526,7 +536,9 @@
     "example": "The dishes are in the sink.",
     "exampleTranslation": "餐具在水槽里。",
     "image": "🚰",
-    "hotspot": "sink"
+    "hotspot": "sink",
+    "audioAsset": "audio-word-kitchen-sink.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-sink.mp3"
   },
   {
     "id": "kitchen-faucet",
@@ -537,7 +549,9 @@
     "example": "Turn off the faucet.",
     "exampleTranslation": "关掉水龙头。",
     "image": "🚰",
-    "hotspot": "faucet"
+    "hotspot": "faucet",
+    "audioAsset": "audio-word-kitchen-faucet.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-faucet.mp3"
   },
   {
     "id": "kitchen-dishwasher",
@@ -548,7 +562,9 @@
     "example": "The plates are in the dishwasher.",
     "exampleTranslation": "盘子在洗碗机里。",
     "image": "🫧",
-    "hotspot": "dishwasher"
+    "hotspot": "dishwasher",
+    "audioAsset": "audio-word-kitchen-dishwasher.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-dishwasher.mp3"
   },
   {
     "id": "kitchen-cabinet",
@@ -559,7 +575,9 @@
     "example": "The cups are in the cabinet.",
     "exampleTranslation": "杯子在橱柜里。",
     "image": "🗄️",
-    "hotspot": "cabinet"
+    "hotspot": "cabinet",
+    "audioAsset": "audio-word-kitchen-cabinet.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-cabinet.mp3"
   },
   {
     "id": "kitchen-drawer",
@@ -570,7 +588,9 @@
     "example": "The forks are in the drawer.",
     "exampleTranslation": "叉子在抽屉里。",
     "image": "🗄️",
-    "hotspot": "drawer"
+    "hotspot": "drawer",
+    "audioAsset": "audio-word-kitchen-drawer.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-drawer.mp3"
   },
   {
     "id": "kitchen-countertop",
@@ -581,7 +601,9 @@
     "example": "The kettle is on the countertop.",
     "exampleTranslation": "水壶在厨房台面上。",
     "image": "▰",
-    "hotspot": "countertop"
+    "hotspot": "countertop",
+    "audioAsset": "audio-word-kitchen-countertop.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-countertop.mp3"
   },
   {
     "id": "kitchen-kettle",
@@ -592,7 +614,9 @@
     "example": "The water is hot in the kettle.",
     "exampleTranslation": "水壶里的水很热。",
     "image": "🫖",
-    "hotspot": "kettle"
+    "hotspot": "kettle",
+    "audioAsset": "audio-word-kitchen-kettle.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-kettle.mp3"
   },
   {
     "id": "kitchen-toaster",
@@ -603,7 +627,9 @@
     "example": "The toast is in the toaster.",
     "exampleTranslation": "吐司在烤面包机里。",
     "image": "🍞",
-    "hotspot": "toaster"
+    "hotspot": "toaster",
+    "audioAsset": "audio-word-kitchen-toaster.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-toaster.mp3"
   },
   {
     "id": "kitchen-blender",
@@ -614,7 +640,9 @@
     "example": "I make juice with the blender.",
     "exampleTranslation": "我用搅拌机做果汁。",
     "image": "🥤",
-    "hotspot": "blender"
+    "hotspot": "blender",
+    "audioAsset": "audio-word-kitchen-blender.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-blender.mp3"
   },
   {
     "id": "kitchen-coffee-maker",
@@ -625,7 +653,9 @@
     "example": "The coffee maker is ready.",
     "exampleTranslation": "咖啡机准备好了。",
     "image": "☕",
-    "hotspot": "coffee-maker"
+    "hotspot": "coffee-maker",
+    "audioAsset": "audio-word-kitchen-coffee-maker.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-coffee-maker.mp3"
   },
   {
     "id": "kitchen-cutting-board",
@@ -636,7 +666,9 @@
     "example": "Cut the tomato on the cutting board.",
     "exampleTranslation": "在砧板上切西红柿。",
     "image": "🪵",
-    "hotspot": "cutting-board"
+    "hotspot": "cutting-board",
+    "audioAsset": "audio-word-kitchen-cutting-board.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-cutting-board.mp3"
   },
   {
     "id": "kitchen-knife",
@@ -647,7 +679,9 @@
     "example": "Be careful with the knife.",
     "exampleTranslation": "小心用刀。",
     "image": "🔪",
-    "hotspot": "knife"
+    "hotspot": "knife",
+    "audioAsset": "audio-word-kitchen-knife.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-knife.mp3"
   },
   {
     "id": "kitchen-frying-pan",
@@ -658,7 +692,9 @@
     "example": "The eggs are in the frying pan.",
     "exampleTranslation": "鸡蛋在煎锅里。",
     "image": "🍳",
-    "hotspot": "frying-pan"
+    "hotspot": "frying-pan",
+    "audioAsset": "audio-word-kitchen-frying-pan.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-frying-pan.mp3"
   },
   {
     "id": "kitchen-pot",
@@ -669,7 +705,9 @@
     "example": "The soup is in the pot.",
     "exampleTranslation": "汤在锅里。",
     "image": "🍲",
-    "hotspot": "pot"
+    "hotspot": "pot",
+    "audioAsset": "audio-word-kitchen-pot.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-pot.mp3"
   },
   {
     "id": "kitchen-lid",
@@ -680,7 +718,9 @@
     "example": "Put the lid on the pot.",
     "exampleTranslation": "把盖子盖在锅上。",
     "image": "⭕",
-    "hotspot": "lid"
+    "hotspot": "lid",
+    "audioAsset": "audio-word-kitchen-lid.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-lid.mp3"
   },
   {
     "id": "kitchen-plate",
@@ -691,7 +731,9 @@
     "example": "The sandwich is on the plate.",
     "exampleTranslation": "三明治在盘子里。",
     "image": "🍽️",
-    "hotspot": "plate"
+    "hotspot": "plate",
+    "audioAsset": "audio-word-kitchen-plate.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-plate.mp3"
   },
   {
     "id": "kitchen-bowl",
@@ -702,7 +744,9 @@
     "example": "This bowl is blue.",
     "exampleTranslation": "这个碗是蓝色的。",
     "image": "🥣",
-    "hotspot": "bowl"
+    "hotspot": "bowl",
+    "audioAsset": "audio-word-kitchen-bowl.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-bowl.mp3"
   },
   {
     "id": "kitchen-cup",
@@ -714,7 +758,9 @@
     "exampleTranslation": "我用这个杯子喝茶。",
     "image": "☕",
     "imageAsset": "cup.png",
-    "hotspot": "cup"
+    "hotspot": "cup",
+    "audioAsset": "audio-word-kitchen-cup.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-cup.mp3"
   },
   {
     "id": "kitchen-glass",
@@ -725,7 +771,9 @@
     "example": "Please give me a glass of water.",
     "exampleTranslation": "请给我一杯水。",
     "image": "🥛",
-    "hotspot": "glass"
+    "hotspot": "glass",
+    "audioAsset": "audio-word-kitchen-glass.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-glass.mp3"
   },
   {
     "id": "kitchen-fork",
@@ -736,7 +784,9 @@
     "example": "I eat salad with a fork.",
     "exampleTranslation": "我用叉子吃沙拉。",
     "image": "🍴",
-    "hotspot": "fork"
+    "hotspot": "fork",
+    "audioAsset": "audio-word-kitchen-fork.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-fork.mp3"
   },
   {
     "id": "kitchen-spoon",
@@ -747,7 +797,9 @@
     "example": "Use a spoon for the soup.",
     "exampleTranslation": "喝汤用勺子。",
     "image": "🥄",
-    "hotspot": "spoon"
+    "hotspot": "spoon",
+    "audioAsset": "audio-word-kitchen-spoon.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-spoon.mp3"
   },
   {
     "id": "kitchen-chopsticks",
@@ -758,7 +810,9 @@
     "example": "I eat noodles with chopsticks.",
     "exampleTranslation": "我用筷子吃面条。",
     "image": "🥢",
-    "hotspot": "chopsticks"
+    "hotspot": "chopsticks",
+    "audioAsset": "audio-word-kitchen-chopsticks.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-chopsticks.mp3"
   },
   {
     "id": "kitchen-bottle",
@@ -769,7 +823,9 @@
     "example": "The bottle is full of water.",
     "exampleTranslation": "瓶子里装满了水。",
     "image": "🍾",
-    "hotspot": "bottle"
+    "hotspot": "bottle",
+    "audioAsset": "audio-word-kitchen-bottle.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-bottle.mp3"
   },
   {
     "id": "kitchen-jar",
@@ -780,7 +836,9 @@
     "example": "The cookies are in the jar.",
     "exampleTranslation": "饼干在罐子里。",
     "image": "🫙",
-    "hotspot": "jar"
+    "hotspot": "jar",
+    "audioAsset": "audio-word-kitchen-jar.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-jar.mp3"
   },
   {
     "id": "kitchen-trash-can",
@@ -791,7 +849,9 @@
     "example": "Put it in the trash can.",
     "exampleTranslation": "把它放进垃圾桶。",
     "image": "🗑️",
-    "hotspot": "trash-can"
+    "hotspot": "trash-can",
+    "audioAsset": "audio-word-kitchen-trash-can.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-trash-can.mp3"
   },
   {
     "id": "kitchen-dish-towel",
@@ -802,7 +862,9 @@
     "example": "Dry the plate with a dish towel.",
     "exampleTranslation": "用厨房毛巾擦干盘子。",
     "image": "🧻",
-    "hotspot": "dish-towel"
+    "hotspot": "dish-towel",
+    "audioAsset": "audio-word-kitchen-dish-towel.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-dish-towel.mp3"
   },
   {
     "id": "kitchen-apron",
@@ -813,7 +875,9 @@
     "example": "I wear an apron when I cook.",
     "exampleTranslation": "我做饭时穿围裙。",
     "image": "👗",
-    "hotspot": "apron"
+    "hotspot": "apron",
+    "audioAsset": "audio-word-kitchen-apron.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-apron.mp3"
   },
   {
     "id": "kitchen-table",
@@ -824,7 +888,9 @@
     "example": "Dinner is on the table.",
     "exampleTranslation": "晚饭在桌上。",
     "image": "🍽️",
-    "hotspot": "table"
+    "hotspot": "table",
+    "audioAsset": "audio-word-kitchen-table.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-table.mp3"
   },
   {
     "id": "kitchen-chair",
@@ -835,7 +901,9 @@
     "example": "There are two chairs at the table.",
     "exampleTranslation": "桌边有两把椅子。",
     "image": "🪑",
-    "hotspot": "chair"
+    "hotspot": "chair",
+    "audioAsset": "audio-word-kitchen-chair.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-chair.mp3"
   },
   {
     "id": "kitchen-fruit-basket",
@@ -846,7 +914,9 @@
     "example": "The fruit basket is on the table.",
     "exampleTranslation": "水果篮在桌上。",
     "image": "🍎",
-    "hotspot": "fruit-basket"
+    "hotspot": "fruit-basket",
+    "audioAsset": "audio-word-kitchen-fruit-basket.mp3",
+    "exampleAudioAsset": "audio-example-kitchen-fruit-basket.mp3"
   },
   {
     "id": "supermarket-cart",
