@@ -29,7 +29,17 @@
   let englishVoices = [];
 
   function defaultProgress() {
-    return { favorites: [], mastered: [], viewed: {}, review: [], practiceResults: [], wordStats: {}, version: 2 };
+    return {
+      favorites: [],
+      mastered: [],
+      viewed: {},
+      review: [],
+      practiceResults: [],
+      wordStats: {},
+      phraseStats: {},
+      plan: { startedAt: null, completedDays: [], completedAt: null },
+      version: 3
+    };
   }
 
   function emptyWordStat() {
@@ -44,6 +54,17 @@
     progress.practiceResults = Array.isArray(progress.practiceResults) ? progress.practiceResults : [];
     progress.viewed = progress.viewed && typeof progress.viewed === 'object' ? progress.viewed : {};
     progress.wordStats = progress.wordStats && typeof progress.wordStats === 'object' ? progress.wordStats : {};
+    progress.phraseStats = progress.phraseStats && typeof progress.phraseStats === 'object' ? progress.phraseStats : {};
+    const savedPlan = progress.plan && typeof progress.plan === 'object' ? progress.plan : {};
+    const completedDays = Array.isArray(savedPlan.completedDays) ? savedPlan.completedDays : [];
+    progress.plan = {
+      startedAt: typeof savedPlan.startedAt === 'string' ? savedPlan.startedAt : null,
+      completedDays: completedDays.map(item => {
+        if (Number.isInteger(item)) return { day: item, completedAt: null };
+        return item && Number.isInteger(item.day) ? { day: item.day, completedAt: item.completedAt || null } : null;
+      }).filter(item => item && item.day >= 1 && item.day <= 7),
+      completedAt: typeof savedPlan.completedAt === 'string' ? savedPlan.completedAt : null
+    };
 
     progress.mastered.forEach(id => {
       if (!progress.wordStats[id]) progress.wordStats[id] = Object.assign(emptyWordStat(), { stage: 4, level: 'mastered' });
@@ -54,7 +75,7 @@
     Object.keys(progress.viewed).forEach(id => {
       if (!progress.wordStats[id]) progress.wordStats[id] = emptyWordStat();
     });
-    progress.version = 2;
+    progress.version = 3;
     syncDerivedLists(progress);
     return progress;
   }
@@ -226,6 +247,24 @@
     const progress = getProgress();
     progress.practiceResults = [result, ...(progress.practiceResults || [])].slice(0, 30);
     saveProgress(progress);
+  }
+
+  function recordPhraseListen(id, kind = 'phrase') {
+    const progress = getProgress();
+    const stat = Object.assign({ phraseListens: 0, sentenceListens: 0, lastListened: null }, progress.phraseStats[id] || {});
+    if (kind === 'sentence') stat.sentenceListens += 1;
+    else stat.phraseListens += 1;
+    stat.lastListened = new Date().toISOString();
+    progress.phraseStats[id] = stat;
+    saveProgress(progress);
+    return stat;
+  }
+
+  function getListenedPhraseIds(progress = getProgress()) {
+    return Object.keys(progress.phraseStats || {}).filter(id => {
+      const stat = progress.phraseStats[id];
+      return Number(stat?.phraseListens || 0) + Number(stat?.sentenceListens || 0) > 0;
+    });
   }
 
   async function loadVocabulary() {
@@ -533,7 +572,10 @@
           : '<span>常用搭配</span><small>这个词的短语正在补充中</small>';
         phraseBox.querySelectorAll('[data-phrase-index]').forEach(button => button.addEventListener('click', () => {
           const item = related[Number(button.dataset.phraseIndex)];
-          if (item) speak(item.phrase, button, 0.82, item.audioAsset);
+          if (item) {
+            recordPhraseListen(item.id, 'phrase');
+            speak(item.phrase, button, 0.82, item.audioAsset);
+          }
         }));
       }).catch(() => { phraseBox.innerHTML = '<small>短语数据暂时无法加载</small>'; });
     }
@@ -572,6 +614,8 @@
     recordWordAnswer,
     clearMistake,
     savePracticeResult,
+    recordPhraseListen,
+    getListenedPhraseIds,
     loadVocabulary,
     loadHotspots,
     loadPhrases,

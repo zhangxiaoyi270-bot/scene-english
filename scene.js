@@ -138,11 +138,12 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   function renderPhraseGrid() {
     const phrases = scenePhrases();
+    const listenedIds = new Set(app.getListenedPhraseIds());
     const grid = document.getElementById('scene-phrase-grid');
     document.getElementById('scene-phrase-count').textContent = `${phrases.length} 组`;
     grid.innerHTML = phrases.length ? phrases.map((item, index) => `
-      <article class="scene-phrase-card">
-        <div class="phrase-card-top"><span>${String(index + 1).padStart(2, '0')}</span><button type="button" data-phrase-index="${index}" data-audio-kind="phrase" aria-label="朗读短语 ${app.escapeHtml(item.phrase)}">▶ 听短语</button></div>
+      <article class="scene-phrase-card ${listenedIds.has(item.id) ? 'is-listened' : ''}">
+        <div class="phrase-card-top"><span>${String(index + 1).padStart(2, '0')}<b>${listenedIds.has(item.id) ? '已听' : '未听'}</b></span><button type="button" data-phrase-index="${index}" data-audio-kind="phrase" aria-label="朗读短语 ${app.escapeHtml(item.phrase)}">▶ 听短语</button></div>
         <h3>${app.escapeHtml(item.phrase)}</h3>
         <strong>${app.escapeHtml(item.meaning)}</strong>
         <div class="phrase-sentence">
@@ -154,7 +155,13 @@ document.addEventListener('DOMContentLoaded', async () => {
     grid.querySelectorAll('[data-audio-kind]').forEach(button => button.addEventListener('click', () => {
       const item = phrases[Number(button.dataset.phraseIndex)];
       if (!item) return;
-      if (button.dataset.audioKind === 'phrase') app.speak(item.phrase, button, 0.82, item.audioAsset);
+      const kind = button.dataset.audioKind === 'phrase' ? 'phrase' : 'sentence';
+      app.recordPhraseListen(item.id, kind);
+      const card = button.closest('.scene-phrase-card');
+      card?.classList.add('is-listened');
+      const status = card?.querySelector('.phrase-card-top span b');
+      if (status) status.textContent = '已听';
+      if (kind === 'phrase') app.speak(item.phrase, button, 0.82, item.audioAsset);
       else app.speak(item.sentence, button, button.dataset.audioKind === 'sentence-slow' ? 0.58 : 0.82, item.sentenceAudioAsset);
     }));
   }

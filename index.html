@@ -6,7 +6,7 @@
   <meta name="description" content="看图学英语：在真实生活场景中认识物品、听发音、做练习。">
   <title>看图学英语 · Scene English</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="styles.css?v=3.8">
+    <link rel="stylesheet" href="styles.css?v=3.9">
 </head>
 <body data-page="home">
   <header class="site-header">
@@ -17,6 +17,7 @@
     <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false">☰</button>
     <nav class="main-nav" aria-label="主导航">
       <a class="active" href="index.html">首页</a>
+      <a href="plan.html">7天计划</a>
       <a href="scene.html?scene=bedroom">场景学习</a>
       <a href="practice.html">练习</a>
       <a href="review.html">今日复习</a>
@@ -57,6 +58,20 @@
           </div>
         </div>
         <span class="visual-note">点击物品 · 学习单词</span>
+      </div>
+    </section>
+
+    <section class="section-shell home-plan-card" aria-labelledby="home-plan-title">
+      <div class="home-plan-copy">
+        <span class="eyebrow">每天10分钟</span>
+        <h2 id="home-plan-title">不知道从哪里开始？跟着7天计划学。</h2>
+        <p id="home-plan-message">从5个卧室单词开始，网站会根据真实学习记录自动解锁下一天。</p>
+        <a class="button button-primary" id="home-plan-link" href="plan.html">开始7天计划 →</a>
+      </div>
+      <div class="home-plan-progress">
+        <div><span>计划进度</span><strong id="home-plan-count">0 / 7 天</strong></div>
+        <div class="home-plan-bar"><i id="home-plan-bar"></i></div>
+        <ol id="home-plan-dots" aria-label="7天计划进度"></ol>
       </div>
     </section>
 
@@ -101,7 +116,7 @@
   </main>
 
   <footer class="site-footer"><span>看图学英语 · Scene English</span><span>让英语回到真实生活里</span></footer>
-    <script src="app.js?v=3.8"></script>
-    <script src="home.js?v=3.8"></script>
+    <script src="app.js?v=3.9"></script>
+    <script src="home.js?v=3.9"></script>
 </body>
 </html>

@@ -4,7 +4,9 @@ document.addEventListener('DOMContentLoaded', async () => {
     const words = await app.loadVocabulary();
     renderScenes(words);
     renderDashboard(words);
+    renderPlanSnapshot();
     window.addEventListener('progresschange', () => renderDashboard(words));
+    window.addEventListener('progresschange', renderPlanSnapshot);
   } catch (error) {
     app.showToast('无法加载词汇数据，请通过本地服务器打开网站');
     console.error(error);
@@ -45,5 +47,27 @@ document.addEventListener('DOMContentLoaded', async () => {
       return word ? `<a class="recent-item" href="scene.html?scene=${word.scene}&word=${word.id}"><span class="recent-item-icon">${app.wordVisualHtml(word, 'recent-object-image')}</span><div><strong>${word.word}</strong><small>${word.meaning} · ${app.SCENES[word.scene].cn}</small></div></a>` : '';
     }).join('') : '<div class="empty-inline">还没有学习记录，去场景里点击一个物品开始吧。</div>';
     renderScenes(words);
+  }
+
+  function renderPlanSnapshot() {
+    const progress = app.getProgress();
+    const completed = new Set((progress.plan?.completedDays || []).map(item => Number(item.day || item)).filter(Boolean));
+    const count = completed.size;
+    const nextDay = Array.from({ length: 7 }, (_, index) => index + 1).find(day => !completed.has(day));
+    document.getElementById('home-plan-count').textContent = `${count} / 7 天`;
+    document.getElementById('home-plan-bar').style.width = `${Math.round(count / 7 * 100)}%`;
+    document.getElementById('home-plan-dots').innerHTML = Array.from({ length: 7 }, (_, index) => `<li class="${completed.has(index + 1) ? 'done' : nextDay === index + 1 && progress.plan?.startedAt ? 'active' : ''}"><span>${completed.has(index + 1) ? '✓' : index + 1}</span></li>`).join('');
+    const link = document.getElementById('home-plan-link');
+    const message = document.getElementById('home-plan-message');
+    if (!progress.plan?.startedAt) {
+      link.textContent = '开始7天计划 →';
+      message.textContent = '从5个卧室单词开始，网站会根据真实学习记录自动解锁下一天。';
+    } else if (nextDay) {
+      link.textContent = `继续第${nextDay}天 →`;
+      message.textContent = `已经完成${count}天。回到计划页查看今天的任务和实时完成进度。`;
+    } else {
+      link.textContent = '查看结营成果 →';
+      message.textContent = '7天计划已经完成，继续按学习、练习、复习的节奏巩固记忆。';
+    }
   }
 });

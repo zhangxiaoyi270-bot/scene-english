@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="看图学英语7天零基础学习计划：每天10分钟，按步骤完成场景学习、跟读、练习和复习。">
+  <title>7天学习计划 · 看图学英语</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=3.9">
+</head>
+<body data-page="plan">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">看</span><span><strong>看图学英语</strong><small>Scene English</small></span></a>
+    <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="主导航"><a href="index.html">首页</a><a class="active" href="plan.html">7天计划</a><a href="scene.html?scene=bedroom">场景学习</a><a href="practice.html">练习</a><a href="review.html">今日复习</a><a href="vocabulary.html">我的词汇</a></nav>
+    <a class="header-progress" href="vocabulary.html"><span class="mini-ring" id="header-ring"><b>0%</b></span><span>学习进度</span></a>
+  </header>
+
+  <main class="plan-page section-shell">
+    <section class="plan-hero">
+      <div class="plan-hero-copy">
+        <span class="eyebrow">零基础入门路线</span>
+        <h1>7天建立第一套<br><em>生活英语记忆。</em></h1>
+        <p>每天约10分钟，从熟悉的生活场景开始。先看图认识，再听音跟读，最后用练习和复习把单词真正记住。</p>
+        <div class="plan-hero-actions">
+          <button class="button button-primary" id="start-plan" type="button">开始7天计划 →</button>
+          <a class="button button-ghost" id="continue-plan" href="scene.html?scene=bedroom" hidden>继续今天的任务 →</a>
+        </div>
+        <small class="plan-save-note">计划和打卡会自动保存在当前设备，也会包含在学习进度导出文件中。</small>
+      </div>
+      <div class="plan-overview-card">
+        <div class="plan-ring" id="plan-ring" style="--plan-progress:0"><div><strong id="plan-ring-value">0/7</strong><small>已完成</small></div></div>
+        <div class="plan-overview-copy"><span id="plan-status-label">尚未开始</span><strong id="plan-next-title">准备好就从第1天开始</strong><small id="plan-next-summary">今天只需要认识5个卧室单词。</small></div>
+      </div>
+    </section>
+
+    <section class="plan-stats" aria-label="学习计划数据">
+      <article><span class="plan-stat-icon mint">✓</span><div><small>完成天数</small><strong id="plan-completed-count">0 / 7</strong></div></article>
+      <article><span class="plan-stat-icon blue">Aa</span><div><small>已经认识</small><strong><b id="plan-viewed-count">0</b> 个词</strong></div></article>
+      <article><span class="plan-stat-icon orange">▶</span><div><small>短语跟读</small><strong><b id="plan-phrase-count">0</b> 组</strong></div></article>
+      <article><span class="plan-stat-icon cream">◎</span><div><small>完成练习</small><strong><b id="plan-practice-count">0</b> 次</strong></div></article>
+    </section>
+
+    <section class="plan-content">
+      <div class="plan-section-heading">
+        <div><span class="eyebrow">每天一个小目标</span><h2>你的7天学习路线</h2></div>
+        <p>完成当天要求后即可打卡并解锁下一天。已经学过的内容会自动计入。</p>
+      </div>
+      <div class="plan-timeline" id="plan-timeline" aria-live="polite"></div>
+    </section>
+
+    <section class="plan-finish" id="plan-finish" hidden>
+      <div><span class="eyebrow">计划完成</span><h2>你已经走完第一段学习路线</h2><p>继续按照“学习新词—练习—间隔复习”的节奏，把更多生活场景变成自己的英语。</p></div>
+      <div><a class="button button-light" href="review.html">查看今日复习</a><a class="button button-ghost" href="vocabulary.html">查看学习成果</a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>看图学英语 · Scene English</span><span>每天10分钟，7天完成第一次英语打卡</span></footer>
+  <script src="app.js?v=3.9"></script>
+  <script src="plan.js?v=3.9"></script>
+</body>
+</html>
